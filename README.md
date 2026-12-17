@@ -32,7 +32,7 @@ MySQL Server (本機或遠端資料庫)
 cd FilePath
 
 # 建立虛擬環境(名稱可自訂)
-python -m venv myenv
+python -m venv .venv
 
 # 啟動虛擬環境 (Windows VSC)
 myenv\Scripts\activate.ps1
